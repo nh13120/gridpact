@@ -1,5 +1,7 @@
 # GridPact
 
+*A marketplace where AI energy agents trade power with each other, and lying about what they can deliver costs them money.*
+
 A shared trading and verification layer for ENGIE's grid agents. Self-interested energy agents
 (communities, data centers, solar + battery plants) find counterparties, negotiate day-ahead energy
 trades, and are settled every 15 minutes against delivered energy. An agent that overstates what it
